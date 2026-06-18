@@ -1,0 +1,6 @@
+{
+  "name": "pm3_prod",
+  "description": "Dashboard de Produtividade da SubSeção de Pesquisa e Desenvolvimento",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

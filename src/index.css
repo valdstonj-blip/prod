@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0f172a; /* Charcoal Escuro */
+  --color-brand-slate: #475569;
+  --color-brand-blue-accent: #38bdf8; /* Azul Operacional */
+  --color-brand-emerald: #00c27e; /* Verde Esmeralda Sucesso */
+  --color-brand-vibrant-blue: #0ea5e9;
+  --color-brand-rose: #f43f5e; /* Rosa/Vinho Alerta */
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F8FAFC] text-slate-900 antialiased font-sans;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl border border-slate-100 shadow-sm transition-all duration-300 hover:shadow-md;
+  }
+  
+  .btn-primary {
+    @apply px-4 py-2.5 bg-brand-navy text-white rounded-xl hover:bg-slate-800 transition-all font-bold flex items-center gap-2 shadow-sm text-sm uppercase tracking-wider;
+  }
+}
+
+/* Custom Scrollbars with high visibility and cross-browser support */
+.custom-scrollbar {
+  scrollbar-width: auto;
+  scrollbar-color: #334155 #f1f5f9;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+  display: block !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+  border-radius: 10px !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569 !important; /* Slate-600 */
+  border-radius: 10px !important;
+  border: 1.5px solid #f1f5f9 !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #0f172a !important; /* Brand Navy hover */
+}
